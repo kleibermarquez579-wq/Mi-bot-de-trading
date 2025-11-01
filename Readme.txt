@@ -1,0 +1,1 @@
+bot para hacer trading
